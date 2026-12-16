@@ -49,3 +49,11 @@ md5 = "f88354ec482be09aeccd76a97bb75868"
 [[bios]]
 name = ["jp_mcd1_9112.bin"]
 md5 = "bdeb4c47da613946d422d97d98b21cda"
+
+[storage]
+devices = ["backup"]
+
+[storage.backup]
+name = "Internal Backup RAM"
+raw = true
+user = true

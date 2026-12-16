@@ -195,3 +195,11 @@ sha1 = "3fc9358072f74bd24e3e297ea11b2bf15a7af891"
 name = ["X'Eye (1993-12-27)(JVC - Sega)(US).bin"]
 md5 = "82ce2363f7ddc620b9c255d35833118f"
 sha1 = "651f14d5a5e0ecb974a60c0f43b1d2006323fb09"
+
+[storage]
+devices = ["backup"]
+
+[storage.backup]
+name = "Internal Backup RAM"
+raw = true
+user = true

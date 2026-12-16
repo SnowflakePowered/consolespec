@@ -84,3 +84,11 @@ sha1 = "735494ba1b8b9be4930c1c3d62dcc93fb52c71ae"
 name = ["Sega Saturn BIOS v1.01 (1995)(Sega)(JP)(M6)[h].bin"]
 md5 = "cb37ed680c55ed4a0cb3c7eb41497d4a"
 sha1 = "52d06f72aa979d67a2a96c6b860ba47d0c2dd444"
+
+[storage]
+devices = ["backup"]
+
+[storage.backup]
+name = "Internal Backup RAM"
+raw = true
+user = true

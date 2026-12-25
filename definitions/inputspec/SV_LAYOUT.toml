@@ -2,6 +2,9 @@
 id = "SV_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Watara Supervision Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

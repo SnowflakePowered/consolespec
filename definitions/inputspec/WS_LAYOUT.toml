@@ -2,6 +2,9 @@
 id = "WS_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Bandai WonderSwan Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

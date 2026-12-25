@@ -2,6 +2,9 @@
 id = "DSI_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Nintendo DSi Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

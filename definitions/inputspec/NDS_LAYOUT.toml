@@ -2,6 +2,9 @@
 id = "NDS_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Nintendo DS Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

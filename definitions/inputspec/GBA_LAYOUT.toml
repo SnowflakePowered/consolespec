@@ -2,6 +2,9 @@
 id = "GBA_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Game Boy Advance Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

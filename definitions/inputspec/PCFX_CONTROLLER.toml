@@ -3,7 +3,7 @@ id = "PCFX_CONTROLLER"
 type = "controller"
 
 [meta]
-name = "FX-PAD"
+name = "PC-FX Pad"
 
 [[input.button]]
 label = "I"

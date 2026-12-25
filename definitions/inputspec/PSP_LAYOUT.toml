@@ -2,6 +2,9 @@
 id = "PSP_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Playstation Portable Layout"
+
 [[input.button]]
 label = "Cross"
 element = "a"

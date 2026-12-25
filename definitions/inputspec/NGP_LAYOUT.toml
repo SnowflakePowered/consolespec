@@ -2,6 +2,9 @@
 id = "NGP_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Neo Geo Pocket Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

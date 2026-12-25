@@ -2,6 +2,9 @@
 id = "PSV_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Playstation Vita Layout"
+
 [[input.button]]
 label = "Cross"
 element = "a"

@@ -2,6 +2,9 @@
 id = "GB_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Game Boy Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

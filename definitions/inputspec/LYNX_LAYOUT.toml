@@ -2,6 +2,9 @@
 id = "LYNX_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Atari Lynx Layout"
+
 [[input.button]]
 label = "A"
 element = "a"

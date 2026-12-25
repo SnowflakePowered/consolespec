@@ -2,6 +2,9 @@
 id = "3DS_LAYOUT"
 type = "handheld"
 
+[meta]
+name = "Nintendo 3DS Layout"
+
 [[input.button]]
 label = "A"
 element = "a"
